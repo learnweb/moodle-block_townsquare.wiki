@@ -1,4 +1,4 @@
-Neues Plugin: moodle_socialSpace oder moodle_townSquare oder moodle_bulletinBoard
+Neues Plugin: moodle_townSquare
 
 Was ist das Ziel des Plugins?
 - Ziel ist es, ein Plugin zu entwickeln, dass neue Nachrichten, Ankündigungen und Deadlines von Aufgaben zentralisiert, damit der User alles Auf einem Blick hat.
