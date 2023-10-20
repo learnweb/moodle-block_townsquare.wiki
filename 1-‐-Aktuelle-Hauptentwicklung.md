@@ -25,6 +25,8 @@ Erstellte Funktionen und Dateien:
     - templates/main.mustache für die Haupstruktur des Plugins
     - templates/basicletter.mustache, templates/postletter.mustache, templates/activitycompletionletter.mustache für das Aussehen eines Letters
 
+    Weitere Dateien für die language Strings u. ä.
+
 Fehlende Komponenten/ Fehler:
 - Bei allen "activity completions" verschwindet der Letter nicht, wenn die Aufgabe als erfüllt betrachtet ist. Das liegt daran, dass in der Datenbank "mdl_event" das Event vom Plugin nicht entfernt ist, obwohl ein User für sich die Aktivität als abgeschlossen betrachten kann
 -> activity completions müssen entweder noch einmal extra gefiltert werden ob sie noch relevant für einen Nutzer sind oder Events (calendarevents im genauen) müssen anders gesammelt werden. Postevents werden in "classes/townsquareevents" eh separat gesammelt, weshalb diese von diesem Fehler ausgeschlossen sind
