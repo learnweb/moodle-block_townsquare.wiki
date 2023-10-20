@@ -1,6 +1,4 @@
-Genereller Aufbau für Plugin: block_townsquare
-
-Was ist das Ziel des Plugins?
+Was ist das Ziel des Plugins block_townsquare?
 
 Ziel ist es, ein Plugin zu entwickeln, dass neue Nachrichten, Ankündigungen und Deadlines von Aufgaben zentralisiert, damit der User alles Auf einem Blick hat. Im Gegensatz zum Kalender, wo ja auch Abgaben und Termine vermerkt werden oder der Timeline, wo ankommende Aktivitäten aufgelistet sind, soll das neue Plugin auch Nachrichten aus Foren (Forum, Moodleoverflow), Ankündigungen (Aus den Kursen) und ggf. auch Nachrichten aus anderen "Kursen" (wie dem Learnweb-support) beinhalten. Das Plugin soll sich dabei an dem Aufbau und dem Design der Startseite von Studydrive orientieren Was ist der Anwendungsfall?
 
