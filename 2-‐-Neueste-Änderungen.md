@@ -1,3 +1,7 @@
+Woche 23.10.2023 - 29.10.2023:
+- Hinzufügen eines "Orientierungsmarker" an dem aktuellen Tag, sodass zukünftige und vergangene Letters bildlich getrennt werden können
+  - erlaubt Sprung an den aktuellen Tag falls dies irgendwann vorgesehen ist
+
 Woche 16.10.2023 - 22.10.2023:
 - classes/letter/letter.php: Jeder Letter speichert jetzt eine <em>letterid</em>, die vom controller gesetzt wird. Mit der Letterid kann Javascript letter nicht nur an der html-klasse erkennen, sondern anhand der ID einzeln ansprechen.
 - classes/lettercontroller.php: Ein index wurde hinzugefügt beim erstellen der Letter.
