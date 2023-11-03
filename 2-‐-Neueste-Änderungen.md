@@ -1,5 +1,6 @@
 Woche 30.10.2023 - 03.11.2023:
 - Beheben von Fehlern, die beim Testen mit Livedaten auftreten. Unter anderem wurde der SQL-Query angepasst zu:
+
    SELECT e.id, e.name, e.courseid, e.groupid, e.userid, e.modulename, e.instance, e.eventtype, e.timestart, e.visible
    FROM {event} e LEFT JOIN {modules} m ON e.modulename = m.name
    WHERE (e.timestart >= " . $timestart . " OR e.timestart+e.timeduration > " . $timestart . " )
@@ -13,6 +14,7 @@ Woche 23.10.2023 - 29.10.2023:
 - Hinzufügen eines "Orientierungsmarker" an dem aktuellen Tag, sodass zukünftige und vergangene Letters bildlich getrennt werden können
   - erlaubt Sprung an den aktuellen Tag falls dies irgendwann vorgesehen ist
 - Tests des calendarevents-branch mit echten Daten
+
 Woche 16.10.2023 - 22.10.2023:
 - classes/letter/letter.php: Jeder Letter speichert jetzt eine <em>letterid</em>, die vom controller gesetzt wird. Mit der Letterid kann Javascript letter nicht nur an der html-klasse erkennen, sondern anhand der ID einzeln ansprechen.
 - classes/lettercontroller.php: Ein index wurde hinzugefügt beim erstellen der Letter.
