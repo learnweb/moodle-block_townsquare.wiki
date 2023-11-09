@@ -1,6 +1,9 @@
-Woche 30.10.2023 - 03.11.2023:
-- Beheben von Fehlern, die beim Testen mit Livedaten auftreten. Unter anderem wurde der SQL-Query angepasst zu:
+Woche 04.11.2023 - 12.11.2023:
+- SQL queries für posts und calendarevents wurden parametrisiert, um das Einfügen von Parametern über strings zu vermeiden:
+  Beispiel: "WHERE timestart > " . $timestart . " -> "WHERE timestart > :timestart" 
 
+Woche 30.10.2023 - 03.11.2023:
+- Beheben von Fehlern, die beim Testen mit Livedaten auftreten. Unter anderem wurde der Aufruf für calendarevents selbst erstellt:
    SELECT e.id, e.name, e.courseid, e.groupid, e.userid, e.modulename, e.instance, e.eventtype, e.timestart, e.visible
    FROM {event} e LEFT JOIN {modules} m ON e.modulename = m.name
    WHERE (e.timestart >= " . $timestart . " OR e.timestart+e.timeduration > " . $timestart . " )
