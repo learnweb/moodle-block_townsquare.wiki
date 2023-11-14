@@ -1,1 +1,16 @@
-Verschiedenes in der Aktuellen Hauptentwicklung:
+## Verschiedenes in der Aktuellen Hauptentwicklung:
+
+### Schreiben von phpunit-tests:
+
+2 Dateien:
+
+postsevents_test.php:
+- posts aus richtigen kursen
+- richtige anzahl an posts
+- Anonymität richtig angezeigt
+- posts richtig geordnet
+calendarevents_test.php:
+- richtig letters bei eventtypes
+- richtige filterung
+- richtiger course
+- richtige sortierung
