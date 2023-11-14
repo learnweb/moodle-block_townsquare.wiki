@@ -1,6 +1,6 @@
-## Verschiedenes in der Aktuellen Hauptentwicklung:
+Verschiedenes in der Aktuellen Hauptentwicklung:
 
-### Schreiben von phpunit-tests:
+Schreiben von phpunit-tests:
 
 2 Dateien:
 
