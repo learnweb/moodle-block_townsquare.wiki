@@ -9,6 +9,7 @@ postsevents_test.php:
 - richtige anzahl an posts
 - Anonymität richtig angezeigt
 - posts richtig geordnet
+
 calendarevents_test.php:
 - richtig letters bei eventtypes
 - richtige filterung
