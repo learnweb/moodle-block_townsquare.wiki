@@ -10,9 +10,11 @@ postsevents_test.php:
 - Anonymität richtig angezeigt
 - posts richtig geordnet
 - wenn module nicht vorhanden sind (moodleoverflow nicht installiert), sollten keine Fehler passieren
+- wenn der kurs gelöscht wird
 
 calendarevents_test.php:
 - richtig letters bei eventtypes
 - richtige filterung
 - richtiger course
 - richtige sortierung
+- wenn der kurs gelöscht wird
