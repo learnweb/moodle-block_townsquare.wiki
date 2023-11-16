@@ -18,3 +18,4 @@ calendarevents_test.php:
 - richtiger course
 - richtige sortierung
 - wenn der kurs gelöscht wird
+- activity completion implementieren, wenn assign erstellt wird.
