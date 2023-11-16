@@ -9,6 +9,7 @@ postsevents_test.php:
 - richtige anzahl an posts
 - Anonymität richtig angezeigt
 - posts richtig geordnet
+- wenn module nicht vorhanden sind (moodleoverflow nicht installiert), sollten keine Fehler passieren
 
 calendarevents_test.php:
 - richtig letters bei eventtypes
