@@ -1,3 +1,5 @@
+Woche 13.11.2023 - 19.11.2023:
+
 Woche 04.11.2023 - 12.11.2023:
 - SQL queries für posts und calendarevents wurden parametrisiert, um das Einfügen von Parametern über strings zu vermeiden:
   Beispiel: "WHERE timestart > " . $timestart . " -> "WHERE timestart > :timestart" 
