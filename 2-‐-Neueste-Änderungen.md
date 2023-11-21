@@ -1,4 +1,11 @@
+Woche 20.11.2023 - 26.11.2023:
+- PHP-Unit Tests für calendarevents
+
 Woche 13.11.2023 - 19.11.2023:
+- Scrollfunktion hinzugefügt (infinit scrolling) mit CSS
+- Dark Mode unterstützung
+- Texte mit Linebreaks werden besser dargestellt
+- Erste PHP-Unit Tests für postevents
 
 Woche 04.11.2023 - 12.11.2023:
 - SQL queries für posts und calendarevents wurden parametrisiert, um das Einfügen von Parametern über strings zu vermeiden:
