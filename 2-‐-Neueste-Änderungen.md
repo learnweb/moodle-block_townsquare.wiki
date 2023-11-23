@@ -1,5 +1,6 @@
 Woche 20.11.2023 - 26.11.2023:
-- PHP-Unit Tests für calendarevents
+- PHP-Unit Tests für calendarevents und postevents abgeschlossen
+- Coding style verbessert
 
 Woche 13.11.2023 - 19.11.2023:
 - Scrollfunktion hinzugefügt (infinit scrolling) mit CSS
