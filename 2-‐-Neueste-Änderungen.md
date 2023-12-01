@@ -1,3 +1,7 @@
+Woche 27.11.2023 - 03.12.2023:
+- Code cleaning, kleinere Fehler behoben
+- Links in einer postletter messege sind anklickbar
+ 
 Woche 20.11.2023 - 26.11.2023:
 - PHP-Unit Tests für calendarevents und postevents abgeschlossen
 - Coding style verbessert
