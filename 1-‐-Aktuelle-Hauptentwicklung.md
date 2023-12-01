@@ -13,6 +13,7 @@ Erreichte Funktionalitäten:
 - Mit PHPUnit Tests der Calendar- und postevents und des contentcontrollers wird die grundfunktionalität für zukünftige Versionen sichergestellt
 
 Erstellte Funktionen und Dateien:
+
     Javascript:
     - amd/src/postletter.js
 
