@@ -1,5 +1,5 @@
 Nächsten Meilensteine:
-- Fehler in aktuellen Entwicklungsbranch lösen (siehe Aktuelle Hauptenwicklung) und branch mergen mit Produktivbranch
+- Branch mergen mit Produktivbranch
 - neuen Branch erstellen feature/userpreferences für das neue Hauptfeature
 
 
