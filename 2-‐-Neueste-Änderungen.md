@@ -1,5 +1,6 @@
 Woche 04.12.2023 - 10.12.2023:
 - Anpassungen aus dem Code Review implementiert
+
 Woche 27.11.2023 - 03.12.2023:
 - Code cleaning, kleinere Fehler behoben
 - Links in einer postletter messege sind anklickbar
