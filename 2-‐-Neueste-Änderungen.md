@@ -1,3 +1,4 @@
+
 Woche 11.12.2023 - 17.12.2023:
 - Anpassungen aus dem Code Review implementiert
 
