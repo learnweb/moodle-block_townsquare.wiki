@@ -1,6 +1,8 @@
 
 Woche 11.12.2023 - 17.12.2023:
 - Anpassungen aus dem Code Review implementiert
+- Activity completions und basic letters sind nun informativer (language strings verbessert)
+- Datenbankaufrufe bei postletters reduziert
 
 Woche 04.12.2023 - 10.12.2023:
 - Anpassungen aus dem Code Review implementiert
