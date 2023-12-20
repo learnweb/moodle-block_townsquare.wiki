@@ -1,3 +1,9 @@
+Woche 18.12.2020 - 24.12.2023:
+- Support auf Core-Plugins beschränkt
+- Filterung stark verbessert mit Nutzung von core-funktionen
+- Plugin Struktur/Logik des Zusammenspiels von Events-Controller-Letters verbessert
+- Letzte Code-Review Anpassungen
+- 
 
 Woche 11.12.2023 - 17.12.2023:
 - Anpassungen aus dem Code Review implementiert
