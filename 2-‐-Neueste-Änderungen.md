@@ -63,3 +63,5 @@ Woche 16.10.2023 - 22.10.2023:
 Woche 9.10.2023-15.10.2023:
 - classes/letter/postletter.php: Ein Postletter ruft zu einem Post das Profilbild des Authors ab (außer natürlich wenn der Post anonym ist)
 - Anderungen in den templates der letters
+
+***
