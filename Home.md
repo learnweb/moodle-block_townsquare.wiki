@@ -1,7 +1,7 @@
 ### Was ist das Ziel des Plugins block_townsquare?
 Ziel ist es, ein Plugin zu entwickeln, dass neue Nachrichten, Ankündigungen und Deadlines von Aufgaben zentralisiert, damit der Nutzer alles auf einem Blick hat. Im Gegensatz zum Kalender, wo ja auch Abgaben und Termine vermerkt werden oder der Timeline, wo anstehende Aufgaben/Aktivitäten aufgelistet sind, soll Townsquare auch Nachrichten aus Foren (Forum, Moodleoverflow), Ankündigungen (Aus den Kursen) und ggf. auch Nachrichten aus anderen "Kursen" (wie dem Learnweb-support) beinhalten.
 
-### Was ist der Anwendungsfall?
+### Anwendungsfall
 Der User sieht das Plugin permanent auf dem Dashboard und ist somit immer informiert. Dabei kann der User über die Nachrichten scrollen und diese anklicken, wobei er zu der jeweiligen Nachricht/Ankündigung/... weitergeleitet wird.
 
 ### Welche Features soll es haben?
