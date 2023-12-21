@@ -3,7 +3,7 @@ Woche 18.12.2020 - 24.12.2023:
 - Filterung stark verbessert mit Nutzung von core-funktionen
 - Plugin Struktur/Logik des Zusammenspiels von Events-Controller-Letters verbessert
 - Letzte Code-Review Anpassungen
-- 
+- Beginn der Modularisierung von Townsquare - Zusätzliche Letter zu den Core-Letter werden von Subplugins realisiert
 
 Woche 11.12.2023 - 17.12.2023:
 - Anpassungen aus dem Code Review implementiert
