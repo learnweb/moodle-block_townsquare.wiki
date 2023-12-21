@@ -1,4 +1,10 @@
-Woche 18.12.2020 - 24.12.2023:
+Woche 01.01.2024 - 07.01.2024:
+// Weihnachtsferien
+
+Woche 25.12.2023 - 31.12.2023:
+// Weihnachtsferien
+
+Woche 18.12.2023 - 24.12.2023:
 - Support auf Core-Plugins beschränkt
 - Filterung stark verbessert mit Nutzung von core-funktionen
 - Plugin Struktur/Logik des Zusammenspiels von Events-Controller-Letters verbessert
