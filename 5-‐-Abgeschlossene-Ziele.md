@@ -1,4 +1,4 @@
-### Feature Nr. 1: calendarevents
+### Feature: calendarevents
 
 Ziel des Branches:
 - Grundsätzliche Struktur des Plugins festlegen
@@ -29,3 +29,6 @@ Erstellte Funktionen und Dateien:
     - templates/basicletter.mustache, templates/postletter.mustache, templates/activitycompletionletter.mustache für das Aussehen eines Letters
 
     Weitere Dateien für die language Strings u. ä.
+
+
+***
