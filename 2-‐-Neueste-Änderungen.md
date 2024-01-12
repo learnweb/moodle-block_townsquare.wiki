@@ -1,3 +1,5 @@
+Woche 15.01.2024 - 21.01.2024:
+
 Woche 08.01.2024 - 14.01.2024:
 - Einbau von subplugins in townsquareevents -> Tonwsquare holt sich alle subplugin und ruft deren get_events() funktion auf. 
 - Neue locallib, um townsquareevents zu verkleinern -> sort funktion und hilfsfunktionen ausgelagert.
