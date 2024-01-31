@@ -1,4 +1,10 @@
+
+
+Woche 22.01.2024 - 28.01.2024:
+- Farbsettings für die Letters hinzugefügt 
+
 Woche 15.01.2024 - 21.01.2024:
+- Moodleoverflow subplugin hinzugefügt
 
 Woche 08.01.2024 - 14.01.2024:
 - Einbau von subplugins in townsquareevents -> Tonwsquare holt sich alle subplugin und ruft deren get_events() funktion auf. 
