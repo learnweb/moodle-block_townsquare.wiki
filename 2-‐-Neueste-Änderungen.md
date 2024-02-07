@@ -1,4 +1,8 @@
+Woche 05.02.2024 - 11.02.2024
+- Filter in Javascript fertiggestellt
+
 Woche 29.01.2024 - 04.02.2024
+- Arbeit an neuen Filtern für Kurse/Zeiten/Arten von Lettern mit Javascript
 
 Woche 22.01.2024 - 28.01.2024:
 - Farbsettings für die Letters hinzugefügt 
