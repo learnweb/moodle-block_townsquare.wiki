@@ -1,3 +1,6 @@
+Woche 11.03.2024 - 17.03.2024:
+- Speicherung der Filtereinstellungen in der Datenbank. 
+
 Woche 05.02.2024 - 11.02.2024
 - Filter in Javascript fertiggestellt
 
