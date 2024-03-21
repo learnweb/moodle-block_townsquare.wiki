@@ -1,3 +1,6 @@
+Woche 18.03.2024 - 24.03.2024:
+- Implementierung von gespeicherten Filtern aus der Datenbank.
+
 Woche 11.03.2024 - 17.03.2024:
 - Speicherung der Filtereinstellungen in der Datenbank. 
 
