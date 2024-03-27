@@ -1,3 +1,17 @@
+Entwicklungsbranch: feature/userpreferences
+
+Ziel des Branches:
+- Inhalte von Townsquare sollen vom Benutzer gefiltert werden können. Zu den Filtern gehört das ein Kurs-, ein Zeit- und ein Letterfilter. Der Kursfilter wird durch Checkboxes implementiert und jeder in Townsquare anzeigbare Kurs bekommt eine Checkbox. Der Zeitfilter wird durch Radiobuttons implementiert und der Nutzer kann verschiedene Zeiträume in der Vergangenheit und Zukunft angeben, in denen er Inhalte sehen will. Der Letterfilter filtert nach der Art der Benachrichtigung (Posts oder nur deadlines etc.)
+- Die Filter sollen für kommende Sitzungen in der Datenbank gespeichert werden.
+
+Erreichte Funktionalität:
+- Filter mit Javascript, die den Content filtern, in dem die verschiedenen Filter unabhängig ein Letter als "zulässig" markieren. Ein Controller, der auch in Javascript geschrieben ist, zeigt dann nur Inhalte an, die von allen Filtern als "zulässig" markiert worden sind.
+- Zeit und Letterfilter werden in einer Datenbank gespeichert.
+- Es gibt ein neues Seitenpanel, wo der Benutzer die Filter bedienen kann.
+
+Erstellte Dateien/Funktionen:
+- 
+***
 Derzeitiger Entwicklungsbranch: feature/subplugins
 
 Ziel des Branches:
