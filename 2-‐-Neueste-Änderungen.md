@@ -1,3 +1,6 @@
+Woche 25.03.2024 - 31.03.2024:
+- Tests für die Externallib hinzugefügt
+
 Woche 18.03.2024 - 24.03.2024:
 - Implementierung von gespeicherten Filtern aus der Datenbank.
 - Privacy-Provider mit Tests hinzugefügt.
