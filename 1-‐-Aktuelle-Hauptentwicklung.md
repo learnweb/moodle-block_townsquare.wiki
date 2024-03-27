@@ -10,7 +10,9 @@ Erreichte Funktionalität:
 - Es gibt ein neues Seitenpanel, wo der Benutzer die Filter bedienen kann.
 
 Erstellte Dateien/Funktionen:
-- 
+- hallo 
+
+
 ***
 Derzeitiger Entwicklungsbranch: feature/subplugins
 
