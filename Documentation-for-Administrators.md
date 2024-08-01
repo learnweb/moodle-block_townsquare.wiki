@@ -1,0 +1,1 @@
+Documentation for Administrators and those who want to install and run Townsquare on their Moodle-System:
