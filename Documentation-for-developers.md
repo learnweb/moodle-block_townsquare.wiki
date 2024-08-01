@@ -1,4 +1,4 @@
-Documentation for developer of Townsquare:
+## Documentation for developer of Townsquare:
 
 This documentation should help you to fully understand the structure and components of townsquare. Goal is to make issue-solving and the development of new feature easy and that the changes fit in the rest of the programs logic, so that townsquare stays coherent and understandable for the future.
 This documentation is divided into the following sections:
@@ -7,7 +7,7 @@ This documentation is divided into the following sections:
 ### 2. Communication and how data is processed
 ***
 ### 3. Detailed explanation of single components
-# * Townsquareevents and contentcontroller class
+* Townsquareevents and contentcontroller class
 * Letter classes and orientation marker
 * Database structure
 * Lib and Locallib
