@@ -7,19 +7,19 @@ This documentation is divided into the following sections:
 2. Communication and how data is processed
 ***
 3. Detailed explanation of single components
-* 3.1 Townsquareevents and contentcontroller class
-* 3.2 Letter classes and orientation marker
-* 3.3 Database structure
-* 3.4 Lib and Locallib
-* 3.5 Mustache templates
-* 3.6 Javascript and external services
-* 3.7 Settings
-* 3.8 Privacy provider
-* 3.9 Tests
+* Townsquareevents and contentcontroller class
+* Letter classes and orientation marker
+* Database structure
+* Lib and Locallib
+* Mustache templates
+* Javascript and external services
+* Settings
+* Privacy provider
+* Tests
 ***
 4. Personal advice:
-4.1 General programming logic
-4.2 How to add new features
-4.3 How to debug
+* General programming logic
+* How to add new features
+* How to debug
 
 
