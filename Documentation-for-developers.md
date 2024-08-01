@@ -11,7 +11,8 @@ This documentation is divided into the following sections:
 ***
 ### 3. Detailed explanation of single components
 #### Townsquareevents and contentcontroller class
-> a quote >
+> a quote
+
 another text
 
 #### Letter classes and orientation marker
