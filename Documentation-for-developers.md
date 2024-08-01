@@ -7,7 +7,7 @@ This documentation is divided into the following sections:
 ### 2. Communication and how data is processed
 ***
 ### 3. Detailed explanation of single components
-* Townsquareevents and contentcontroller class
+# * Townsquareevents and contentcontroller class
 * Letter classes and orientation marker
 * Database structure
 * Lib and Locallib
