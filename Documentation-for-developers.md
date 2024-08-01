@@ -4,16 +4,14 @@ This documentation should help you to fully understand the structure and compone
 This documentation is divided into the following sections:
 
 ### 1. Overall structure
-Townsquare is designed as a lightweight plugin, that collects information that is already stored in the database. The information is processed by the townsquareevents class and the contentcontroller builds "letter"-objects, that are then rendered and shown to the user. 
-The plugin supports javascripts functions
+Townsquare is designed as a lightweight plugin, that collects information that is already stored in the database.
+The plugin has 3 parts: Data collection and representation, interaction with the user and miscellaneous
 
-
-The core structure looks like this:
+The data collection is the job of townsquareevents class. The contentcontroller builds "letter"-objects, that are then rendered and shown to the user. These two classes are the core of the townsquare plugin. Letter objects represent a single notification. The core structure looks like this:
 
 ![klassendiagram_simple](https://github.com/user-attachments/assets/e01ceef4-9d51-4eeb-8eaf-0b2c834235b8)
 
-
-
+For the interaction with the user the plugin uses javascript. Every user has the ability to filter the content by 3 categories: courses, time span and letter type. 
 
 ***
 ### 2. How data is processed
@@ -49,7 +47,7 @@ The townsquareevents class gathers all the important data and processes it. The 
 #### 
 #### Database structure
 #### Lib and Locallib
-#### Mustache templates
+#### Mustache templates and CSS
 #### Javascript and external services
 #### Settings
 #### Privacy provider
