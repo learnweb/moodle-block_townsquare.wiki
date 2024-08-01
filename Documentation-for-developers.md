@@ -5,20 +5,48 @@ This documentation is divided into the following sections:
 
 ### 1. Overall structure
 Townsquare is designed as a lightweight plugin, that collects information that is already stored in the database. The information is processed by the townsquareevents class and the contentcontroller builds "letter"-objects, that are then rendered and shown to the user. 
+The plugin supports javascripts functions
+
+
 The core structure looks like this:
-![](/home/tamaro/Documents/Uni/Learnweb/townsquaredoku/klassendiagram_simple.png)
+
+![klassendiagram_simple](https://github.com/user-attachments/assets/e01ceef4-9d51-4eeb-8eaf-0b2c834235b8)
+
 
 
 
 ***
-### 2. Communication and how data is processed
+### 2. How data is processed
+
+When loading a page with townsquare in it, townsquare calls the build_content() function of the controller. The controller then calls the get_all_events_sorted() function of the events class. This function retrieves events from 3 origins:
+- Events and activity completions from core modules. These events are stored in the mdl_event datatable. Core modules are all modules that are included in the basic installation of moodle.
+- Posts from the core module mod_forum. A difference from townsquare to other event-showing blocks like the timeline is the support of forum posts. Forum posts messages are shown in the plugin with a link to original post in the forum.
+- Other events and activity completions from other, non-core plugins. The local plugin [townsquaresupport](https://github.com/learnweb/moodle-local_townsquaresupport) supports the use of subplugins. A subplugin for townsquare expands the plugins by retrieving events from one plugin. For more information, see point 4. of the documentation and the documentation of the [townsquaresupport plugin](https://github.com/learnweb/moodle-local_townsquaresupport/wiki/Documentation-for-developers)
+
+The retrieved events are then sorted and filtered. The filter ensure that the user only sees events that he or she should see (e.g. an event to remind the teacher to grade an assignment should not be shown to the student). The contentcontroller takes the finished events and categorizes them in 3 different letter categories:
+- "basic" letters, that are for all kind of events that are not specialized
+- "completion" letters, that are for activity completions
+- "post" letters for the forum posts
+
+Each event is then transformed to a letter object. The letter class is responsible for adding urls and information for the mustache template. Every letter has an export function that has all information right formatted for the template. The contentcontroller puts every exported letter in an array. This array is then used by the townsquare main function (blocks_tonsquare::get_content()) and given to the template that renders the content.
 
 ***
 ### 3. Detailed explanation of single components
-#### Townsquareevents and contentcontroller class
-These two classes are the core of the plugin. 
 
-#### Letter classes and orientation marker
+<details>
+<summary><h4>Contentcontroller and townsquareevents class</h4></summary>
+These two classes are the core of the plugin. The controller is one of the smallest files and acts as an interface between the main function and the townsquareevents class. The build_content() only function is to assign every event an appropriate letter class and set the orientation marker at the right position.
+
+The townsquareevents class gathers all the important data and processes it. The main job is to make sure, that the right data is retrieved and then filtered out. After the call of get_all_events_sorted() the amount of events does not changed and data is only formatted added to an event/letter. The collection is divided in 2 steps. In the first step, records from the database are called. In the sql-query the function makes sure that an event is for the current user, that is in the right timespan (townsquare searches only for events in a specific timespan)  and a few other things like that the related plugin is available/installed. In a second step, every record is checked again with checks that were not possible to include in the sql-query. When all events from subplugins, core modules and forum posts are ready, a mergesort function sorts in descending time order (the newest event comes first).
+</details> 
+
+<details>
+<summary><h4>Letter classes and orientation marker</h4></summary>
+
+</details> 
+
+
+#### 
 #### Database structure
 #### Lib and Locallib
 #### Mustache templates
@@ -28,7 +56,13 @@ These two classes are the core of the plugin.
 #### Tests
 
 ***
-### 4. Personal advice:
+### 4. Subplugins
+
+Subplugins must be programmed manually, as every module can have different events and rules for when an event can be showed to an user. A subplugin events is accessed by a single function from the townsquaresupport and the townsquareevents class access that function, if the local plugin is installed.
+
+
+***
+### 5. Personal advice:
 * General programming logic
 * How to add new features
 * How to debug
