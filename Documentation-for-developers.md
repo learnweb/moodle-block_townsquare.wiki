@@ -1,18 +1,32 @@
 Documentation for developer of Townsquare:
 
 This documentation should help you to fully understand the structure and components of townsquare. Goal is to make issue-solving and the development of new feature easy and that the changes fit in the rest of the programs logic, so that townsquare stays coherent and understandable for the future.
-This documentation is divided into the following sections:
 
 ### 1. Overall structure
-Townsquare is designed as a lightweight plugin, that collects information that is already stored in the database.
-The plugin has 3 parts: Data collection and representation, interaction with the user and miscellaneous
+Townsquare is designed as a lightweight dashboard plugin, that collects information that is already stored in the database.
+The plugin has 3 parts: Data collection and representation, interaction with the user and miscellaneous.
 
-The data collection is the job of townsquareevents class. The contentcontroller builds "letter"-objects, that are then rendered and shown to the user. These two classes are the core of the townsquare plugin. Letter objects represent a single notification. The core structure looks like this:
+A typical townsquare site looks like this:
+
+![townsquare](https://github.com/user-attachments/assets/2933ffe6-6e37-4001-aad9-a50eb9f2a46e)
+
+
+The data collection is the job of townsquareevents class. The contentcontroller builds "letter"-objects, that are then rendered and shown to the user. These two classes are the core of the townsquare plugin. Letter objects represent a single notification. All notifications are rendered at once in an infinite scroll list. The core structure looks like this:
 
 ![klassendiagram_simple](https://github.com/user-attachments/assets/e01ceef4-9d51-4eeb-8eaf-0b2c834235b8)
 
-For the interaction with the user the plugin uses javascript. Every user has the ability to filter the content by 3 categories: courses, time span and letter type. 
+For the interaction with the user the plugin uses javascript. Every user has the ability to filter the content by 3 categories: courses, time span and letter type. The course filter lists all courses that show notifications. With checkboxes the user can select the courses from where he wants to see notifications. The time filter works similar, only that the user selects a timespans with preset buttons:
 
+![image](https://github.com/user-attachments/assets/7dbe5f5d-6873-4929-a3fd-7e233a6a281e)
+
+With the letter filter the user chooses with checkboxes, which kind of notifications are shown:
+
+![image](https://github.com/user-attachments/assets/0ca67925-6b5b-4634-92ec-ac509dde1de9)
+
+User have the ability to store the time and the letter filter setting for future sessions. The filter settings are stored in the database. For more information see "Database structure". The execution is done with javascript and an own moodle web-service.
+
+Administrators can choose in the plugin settings the colors of the letter colors. The rest of the plugin files are the standard moodle files like the version file, the language strings and the privacy provider.
+ 
 ***
 ### 2. How data is processed
 
@@ -27,6 +41,11 @@ The retrieved events are then sorted and filtered. The filter ensure that the us
 - "post" letters for the forum posts
 
 Each event is then transformed to a letter object. The letter class is responsible for adding urls and information for the mustache template. Every letter has an export function that has all information right formatted for the template. The contentcontroller puts every exported letter in an array. This array is then used by the townsquare main function (blocks_tonsquare::get_content()) and given to the template that renders the content.
+
+Here is a visualization of the process:
+
+![townsquare communication](https://github.com/user-attachments/assets/d1dd5057-0f5a-4c16-a889-6ef45b89bae5)
+
 
 ***
 ### 3. Detailed explanation of single components
@@ -43,14 +62,30 @@ The townsquareevents class gathers all the important data and processes it. The 
 
 </details> 
 
+<details>
+<summary><h4>Datatable and privacy provider</h4></summary>
+As mentioned before, townsquare can save the settings of the time and the letter filter in the moodle database. Townsquare defines a datatable "block_townsquare_preferences" with the following scheme:
 
-#### 
-#### Database structure
+
+| Datatable column   | Description |
+| ------------------ | ----------- |
+| id                 | Unique identification of the row |
+| userid             | User that stores the setting. Also unique as every user only uses 1 row, that is updated when needed |
+| timerfilterpast    | Timestamp of how many seconds in the past notifications are shown |
+| timerfilterfuture  | Timestamp of how many seconds in the future notifications are shown |
+| basicletter        | Integer of 0/1 if basic letters are shown |
+| completionletter   | Integer of 0/1 if activity completion letters are shown |
+| postletter         | Integer of 0/1 if post letters are shown |
+
+A row is only created when a user wants to save the current settings. After then, the users row is updated when the user changes the settings and saves them again.
+
+The privacy provider exports the complete users row if wanted (except for the unique table id)
+</details>
+
 #### Lib and Locallib
 #### Mustache templates and CSS
 #### Javascript and external services
 #### Settings
-#### Privacy provider
 #### Tests
 
 ***
