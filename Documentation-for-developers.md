@@ -82,7 +82,14 @@ A row is only created when a user wants to save the current settings. After then
 The privacy provider exports the complete users row if wanted (except for the unique table id)
 </details>
 
-#### Lib and Locallib
+<details>
+<summary><h4>Lib and locallib</h4></summary>
+These Lib is the central file for functions, that are needed to be accessible moodle-wide. It defines the constants for the letter colors as well as functions that are used by townsquare and for subplugins. These are functions for filtering events after the database call, a mergesort to sort the events and getter for central variables like the search timespan and the courses that will be searched for events.
+
+The locallib has functions to shorten the logic of the townsquareevents class and for functions that do not fit in any other file. The check_coreevent() and get_open_close_message() functions are to determine what language string is used for basic letters of core module events. 
+</details> 
+
+
 #### Mustache templates and CSS
 #### Javascript and external services
 #### Settings
