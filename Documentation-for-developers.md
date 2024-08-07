@@ -90,7 +90,43 @@ The locallib has functions to shorten the logic of the townsquareevents class an
 </details> 
 
 
-#### Mustache templates and CSS
+<details>
+<summary><h4>Mustache templates and CSS</h4></summary>
+ <b>CSS Styling</b>
+
+In General, townsquare uses mainly bootstrap 5 and core moodle styles to style the closes. That ensures a unified impression of the plugin in the moodle enviroment and makes it more adaptable to different moodle themes. Townsquare uses own classes only for microstyling and adaptation of bootstrap styles.
+
+<b>Mustache templates</b>
+
+For the html-representation townsquare calls it's main mustache template file, the blockcontent.mustache.
+The anchor div-container has the ID "townsquare_root", which is unique in the block. The block is structured in 2 pieces. On the left is the side panel with the filter the user can interact with. The sidepanel is outsourced in an own 
+template. On the right is the content of townsquare. The blockcontent template receives from the block_townsquare file an array with letters and based on an attribute that each letter has ($isbasic, $isactivitycompletion,...) the template uses the right template to render the notification with the data of the letter.
+
+Sidepanel template:
+
+The user filters and the save button on the sidepanel are build in an "akkordion", that ensures that the outer elemts stay together. The filters itself are collapsable cards (the same elements as the letters) and only one filter at a time is set. Letter and course filters are designed as checkboxes, as a variable count of elements can be active at the same time. Notable is, that the checkboxes of the course filter is build dynamically, as the amount of courses changes. In the time filter, the user can only selected between "see all notifications" and a combination of "past" and "future" notifications. To visualize this, the buttons of the filter change their background to a darker one, when 
+selected:
+
+![ts_timefilter_alltime](https://github.com/user-attachments/assets/cf4669ef-bee8-4b35-a0d8-6d922a0a672e)  ![ts_timefilter_combi](https://github.com/user-attachments/assets/cd97ebe1-c072-44ac-805b-f606614bc782)
+
+The last element of the side panel is the button, that saves the settings of the filters. For more information about this button, see the "Javascript and external service" chapter.
+
+Letter templates:
+
+Every letter type has an own template file. Altough the basic structure is the same, different templates are needed to give each letter unique id's and class namings. Letter are designed ase bootstrap "cards" and in the card root class an unique "contentid" is stored, to make individual access possible. The card header shows course origin and date. The card body content depends on the letter type. Basic and activity completion letters show a same-style message each:
+
+![basic-completion letter](https://github.com/user-attachments/assets/2d4fc39d-e931-4d5f-b286-bff427ffb98e)
+
+The post letter has the most complex structure. As the templates supports moodleoverflows anonymous message system (for more information, see learnwebs [moodleoverflow plugin](https://github.com/learnweb/moodle-mod_moodleoverflow) ) and the private reply system from the forum plugin, additional data is processed. If a post is anonymous, the post author is cleared. For private replys an informational text is placed under the post message. Townsquare shows the whole post message, which can be a problem when a message is very long. For that, a javascript function shrinks long messages and uses a "show more/show less button". This button is part of the template and only shown, when a post has a long message:
+
+
+![showmore1](https://github.com/user-attachments/assets/cef70b1d-d167-41cc-b4af-07745c7df29e)
+
+![showmore2](https://github.com/user-attachments/assets/f07b3858-ced7-4913-9957-ffab48f406bc)
+
+
+</details> 
+
 #### Javascript and external services
 #### Settings
 #### Tests
