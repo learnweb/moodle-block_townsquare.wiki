@@ -122,7 +122,46 @@ The post letter has the most complex structure. As the templates supports moodle
 ![showmore1](https://github.com/user-attachments/assets/cef70b1d-d167-41cc-b4af-07745c7df29e)  ![showmore2](https://github.com/user-attachments/assets/f07b3858-ced7-4913-9957-ffab48f406bc)
 </details> 
 
-#### Javascript and external services
+
+<details>
+<summary><h4>Javascript and external services</h4></summary>
+
+To offer a good user experience the plugin uses javascript for all user interaction. Javascript is used in 3 features:
+- Management of the content filters
+- Saving the user settings in the database
+- Management of long post messages
+
+<b>Management of the content filters</b>
+
+4 javascript files manage the right work of the filters:
+    
+![javascript_filter](https://github.com/user-attachments/assets/477a5529-0746-442f-a1de-d5f026b7d4d1)
+
+
+The filtercontroller is the main component, that actually shows or hides a letter. The controller does not remove any of the filters but hides them by changing their css "display" attribute. Every filter "approves" a letter by adding or removing a class name to the root container of the letter. The classes work similar like a mark, that is removed or put on. A letter is only showed if all filter individually approve a letter. That is very important, as the filters work independent from each other. In the implementation every letter has an observer, that detects when a filter removes/adds their "approved" mark. The observer triggers then the function that decides wether the letter is showed or not.
+
+The course and letter filter files work very similar. They add event listener on their respected checkboxes and check the approval on every letter when a checkbox is clicked.
+The time filter is a little more complex, due to the button groups and the more dynamically time span. When the "All notification" button is clicked, a selection in the other to button groups needs to be removed and vice versa. Additionally, the time span of a button is saved as a string and needs to be converted to an integer to be compared to the letters creation time. Because of that, every button group (all notifications, past notifications, future notifications) has a function that manages their event listener. The central function <i>executefilter</i> approves the letters.
+
+
+<b>Saving the user settings in the database (use of external service)</b>
+
+The usersettings_save.js file has 2 jobs: execute existing user settings from the database to the filters and saving current filter settings in the database.
+
+The trail database to townsquare is pretty simple. When loading townsquare, the main php class block_townsquare reads the databse and gives the setting of the user that calls townsquare to the javascript file. <i>executeusersettings</i> reads the array and triggers the right checkboxes or buttons if needed to execute the settings. Initially all letters are shown and the <i>executeusersettings</i> triggers the letters that should <b>not</b> be shown.
+
+The other way (townsquare to database) is way more complex as a javascript function can not make an sql-call to the database directly.
+The usersettingssave file makes an AJAX call to a php function at townsquare/classes/external/external.php. For more information about how external services work, see the [moodle documentation](https://moodledev.io/docs/4.5/apis/subsystems/external/writing-a-service).
+The external function receives an array of the usersettings, puts them in a record and creates or updates the record in the database.
+The <i>saveusersettings</i> function reads the state of the letter and time filter and puts and creates the array. 
+
+<b>Management of long post messages</b>
+
+At last, the postletter.js checks every post letter and by counting the number of chars. If the chars reach a number of 150, the "show more" button that is always a part of the mustache template is showed an the string is cut at this point. For picture please look at the chapter "mustache templates and css" of this documentation
+</details>
+
+
+
 #### Settings
 #### Tests
 
