@@ -157,13 +157,20 @@ The <i>saveusersettings</i> function reads the state of the letter and time filt
 
 <b>Management of long post messages</b>
 
-At last, the postletter.js checks every post letter and by counting the number of chars. If the chars reach a number of 150, the "show more" button that is always a part of the mustache template is showed an the string is cut at this point. For picture please look at the chapter "mustache templates and css" of this documentation
+At last, the postletter.js checks every post letter and by counting the number of chars. If the chars reach a number of 250, the "show more" button that is always a part of the mustache template is showed an the string is cut at this point. For picture please look at the chapter "mustache templates and css" of this documentation
 </details>
 
 
+<details>
+<summary><h4>Settings</h4></summary>
 
-#### Settings
-#### Tests
+</details> 
+
+
+<details>
+<summary><h4>Tests</h4></summary>
+
+</details> 
 
 ***
 ### 4. Subplugins
