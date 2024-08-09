@@ -57,10 +57,6 @@ These two classes are the core of the plugin. The controller is one of the small
 The townsquareevents class gathers all the important data and processes it. The main job is to make sure, that the right data is retrieved and then filtered out. After the call of get_all_events_sorted() the amount of events does not changed and data is only formatted added to an event/letter. The collection is divided in 2 steps. In the first step, records from the database are called. In the sql-query the function makes sure that an event is for the current user, that is in the right timespan (townsquare searches only for events in a specific timespan)  and a few other things like that the related plugin is available/installed. In a second step, every record is checked again with checks that were not possible to include in the sql-query. When all events from subplugins, core modules and forum posts are ready, a mergesort function sorts in descending time order (the newest event comes first).
 </details> 
 
-<details>
-<summary><h4>Letter classes and orientation marker</h4></summary>
-
-</details> 
 
 <details>
 <summary><h4>Datatable and privacy provider</h4></summary>
@@ -122,6 +118,11 @@ The post letter has the most complex structure. As the templates supports moodle
 ![showmore1](https://github.com/user-attachments/assets/cef70b1d-d167-41cc-b4af-07745c7df29e)  ![showmore2](https://github.com/user-attachments/assets/f07b3858-ced7-4913-9957-ffab48f406bc)
 </details> 
 
+<details>
+<summary><h4>Letter classes and orientation marker</h4></summary>
+The letter classes are responsible for preparing data for the mustache template like formatting data, getting the letter color and adding urls. Basic letter and activity completion letter class are very simple, as they only add the missing urls. The post letter class needs to format the data, as a post can be anonymous (moodleoverflow plugin) or a private reply (forum plugin).
+</details> 
+
 
 <details>
 <summary><h4>Javascript and external services</h4></summary>
@@ -160,13 +161,6 @@ The <i>saveusersettings</i> function reads the state of the letter and time filt
 At last, the postletter.js checks every post letter and by counting the number of chars. If the chars reach a number of 250, the "show more" button that is always a part of the mustache template is showed an the string is cut at this point. For picture please look at the chapter "mustache templates and css" of this documentation
 </details>
 
-
-<details>
-<summary><h4>Settings</h4></summary>
-
-</details> 
-
-
 <details>
 <summary><h4>Tests</h4></summary>
 
@@ -175,11 +169,21 @@ At last, the postletter.js checks every post letter and by counting the number o
 ***
 ### 4. Subplugins
 
-Subplugins must be programmed manually, as every module can have different events and rules for when an event can be showed to an user. A subplugin events is accessed by a single function from the townsquaresupport and the townsquareevents class access that function, if the local plugin is installed.
+As mentioned before, townsquare does not support notifications from all plugins but core plugins. To make it possible that other plugins can show content on townsquare, an additional local plugin [townsquaresupport](https://github.com/learnweb/moodle-local_townsquaresupport) is supported. Townsquaresupport can host subplugins, that retrieves events similar to the <i>townsquareevents</i> class.
 
+![connection_to_subplugin](https://github.com/user-attachments/assets/92ebc3a3-a1f1-424b-99ef-d3f9531e6066)
+
+
+Subplugins must be programmed manually, as every module can have different events and rules for when an event can be showed to an user. A subplugin events is accessed by a single function from the townsquaresupport and the townsquareevents class access that function, if the local plugin is installed. For more information about the exact procedure, please see the [townsquaresupport documentation](https://github.com/learnweb/moodle-local_townsquaresupport/wiki/Documentation-for-developers). Most important for development: events from subplugins are sorted with other events by the townsquareevents class and transformed to "basic" letters by the contentcontroller. 
 
 ***
-### 5. Personal advice:
+### 5. Miscellaneous and personal advice:
+
+<details>
+<summary><h4> Moodleoverflow's special treatment</h4></summary>
+Perhaps you noticed that moodleoverflow is a plugin, that is natively supported by townsquare. The decision to support other plugins in outsourced subplugins was made, when the moodleoverflow notifications were already integrated in townsquare (especially the <i>postletter</i> class). As subplugins should only extract the events make them ready for basic letters, moodleoverflow could not fit in there. Because of that, only the event extraction was outsourced and the data formatting and the rest still remain integrated in townsquare. Reason for that decision was the similarity between moodleoverflow and forum posts and the fact that moodleoverflow is a Learnweb own plugin. This is important because unexpected behavior from moodleoverflow notifications is less expectable and easier to solve. 
+</details>
+
 * General programming logic
 * How to add new features
 * How to debug
