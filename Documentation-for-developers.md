@@ -163,7 +163,7 @@ At last, the postletter.js checks every post letter and by counting the number o
 
 <details>
 <summary><h4>Tests</h4></summary>
-
+To ensure that all plugin features work he plugin has unit and behat tests. The unit tests checks the main php components that retrieves events and checks, if the components work correctly. The behat tests runs through all javascript features.
 </details> 
 
 ***
