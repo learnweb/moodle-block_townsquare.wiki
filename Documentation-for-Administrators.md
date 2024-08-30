@@ -1,7 +1,7 @@
 Documentation for Administrators and those who want to install and run Townsquare on their Moodle-System:
 
 
-*** Townsquare Settings
+**** Townsquare Settings
 
 After installing Townsquare, administrators can set the color of the notifications to adapt the color to the current theme. The default color scheme is adapted to the moodle boost theme.
 
