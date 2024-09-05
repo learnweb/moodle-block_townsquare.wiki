@@ -177,15 +177,10 @@ As mentioned before, townsquare does not support notifications from all plugins 
 Subplugins must be programmed manually, as every module can have different events and rules for when an event can be showed to an user. A subplugin events is accessed by a single function from the townsquaresupport and the townsquareevents class access that function, if the local plugin is installed. For more information about the exact procedure, please see the [townsquaresupport documentation](https://github.com/learnweb/moodle-local_townsquaresupport/wiki/Documentation-for-developers). Most important for development: events from subplugins are sorted with other events by the townsquareevents class and transformed to "basic" letters by the contentcontroller. 
 
 ***
-### 5. Miscellaneous and personal advice:
+### 5. Miscellaneous:
 
 <details>
 <summary><h4> Moodleoverflow's special treatment</h4></summary>
 Perhaps you noticed that moodleoverflow is a plugin, that is natively supported by townsquare. The decision to support other plugins in outsourced subplugins was made, when the moodleoverflow notifications were already integrated in townsquare (especially the <i>postletter</i> class). As subplugins should only extract the events make them ready for basic letters, moodleoverflow could not fit in there. Because of that, only the event extraction was outsourced and the data formatting and the rest still remain integrated in townsquare. Reason for that decision was the similarity between moodleoverflow and forum posts and the fact that moodleoverflow is a Learnweb own plugin. This is important because unexpected behavior from moodleoverflow notifications is less expectable and easier to solve. 
 </details>
-
-* General programming logic
-* How to add new features
-* How to debug
-
 
