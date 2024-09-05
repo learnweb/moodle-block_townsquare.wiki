@@ -42,7 +42,7 @@ Ziel des Branches:
 - Townsquare muss subplugins installieren können und bei der Erstellung des Inhalts die Letter von Subplugin sammeln. 
 
 Erreichte Funktionalität:
-
-Erstellte Dateien/Funktionen:
+- neues Plugin local_townsquaresupport, das Subplugins unterstützt. Townsquare ruft eine Funktion des Plugins auf, um an alle Subpluginevents zu kommen
+- neue Subplugins, die mehr Inhalt bereitstellen
 
 ***
