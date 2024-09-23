@@ -184,3 +184,16 @@ Subplugins must be programmed manually, as every module can have different event
 Perhaps you noticed that moodleoverflow is a plugin, that is natively supported by townsquare. The decision to support other plugins in outsourced subplugins was made, when the moodleoverflow notifications were already integrated in townsquare (especially the <i>postletter</i> class). As subplugins should only extract the events make them ready for basic letters, moodleoverflow could not fit in there. Because of that, only the event extraction was outsourced and the data formatting and the rest still remain integrated in townsquare. Reason for that decision was the similarity between moodleoverflow and forum posts and the fact that moodleoverflow is a Learnweb own plugin. This is important because unexpected behavior from moodleoverflow notifications is less expectable and easier to solve. 
 </details>
 
+<details>
+<summary><h4> Branch naming</h4></summary>
+It is recommended to not name the branches randomly when creating. A simple guideline:
+
+| Branchname          | Description |
+| ------------------- | ----------- |
+| feature/branchname  | Branch with a new functionality |
+| improve/branchname  | Branch that improves a functionality that already exist, without changing the main structure |
+| fix/branchname      | Branch that solves an existing bug |
+| update/branchname   | Branch that adapts the repository for a new release due to a new Moodle version |
+| redesign/branchname | Branch that redesigns or restructures an existing functionality. Changes a logic structure (e.g. new class structure) |
+| clean/branchname    | Branch for code cleaning/beautifying (e. g. clear codechecker warning etc.) |
+</details>
