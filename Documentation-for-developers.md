@@ -197,4 +197,6 @@ It is recommended to not name the branches randomly when creating. A simple guid
 | update/branchname   | Branch that adapts the repository for a new release due to a new Moodle version |
 | redesign/branchname | Branch that redesigns or restructures an existing functionality. Changes a logic structure (e.g. new class structure) |
 | clean/branchname    | Branch for code cleaning/beautifying (e. g. clear codechecker warning etc.) |
+
+It is also recommended to add labels to issues/Pull request and to assign them to an user.
 </details>
