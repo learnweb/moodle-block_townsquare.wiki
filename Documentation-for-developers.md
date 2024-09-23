@@ -188,7 +188,7 @@ Perhaps you noticed that moodleoverflow is a plugin, that is natively supported 
 <summary><h4> Branch naming</h4></summary>
 It is recommended to not name the branches randomly when creating. A simple guideline:
 
-
+<b></b>
 | Branchname          | Description |
 | ------------------- | ----------- |
 | feature/branchname  | Branch with a new functionality |
