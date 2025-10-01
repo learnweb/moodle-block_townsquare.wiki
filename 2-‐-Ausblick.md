@@ -1,3 +1,0 @@
-### Nächsten Hauptentwicklungen:
-
-***
