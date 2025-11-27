@@ -72,7 +72,8 @@ As mentioned before, townsquare can save the settings of the time and the letter
 | basicletter        | Integer of 0/1 if basic letters are shown |
 | completionletter   | Integer of 0/1 if activity completion letters are shown |
 | postletter         | Integer of 0/1 if post letters are shown |
-
+| courses            | JSON that saves which courses show notifications |
+ 
 A row is only created when a user wants to save the current settings. After then, the users row is updated when the user changes the settings and saves them again.
 
 The privacy provider exports the complete users row if wanted (except for the unique table id)
